@@ -1,13 +1,13 @@
 {
   "$schema": "https://fundingjson.org/schema/v1.1.0.json",
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "entity": {
     "type": "organisation",
     "role": "maintainer",
     "name": "Serenity BDD Project",
     "email": "john.smart@wakaleo.com",
     "phone": "",
-    "description": "Serenity BDD is an open-source test automation framework that helps teams write maintainable acceptance tests and produce rich, readable reports (living documentation). Funding supports ongoing maintenance, technology upgrades (including Playwright integration aligned with established Serenity patterns such as Screenplay), documentation, and contributor support. Requested funding amounts represent upper bounds; work will be prioritised pragmatically based on available funding and maintainer capacity.",
+    "description": "Serenity BDD is an open-source test automation framework for Java that helps teams write maintainable acceptance tests and produce rich, readable reports (living documentation). Over the last quarter, Serenity BDD libraries were downloaded around 7 million times a month from Maven Central, by more than 15,000 companies. Until the end of 2026, much of Serenity BDD's security maintenance was funded through Tidelift, which is ending its maintainer programme. Funding now supports prompt handling of security vulnerabilities and defects, dependency upgrades, support for AI-assisted test development, documentation, and contributor support. Requested amounts are upper bounds; work is prioritised based on available funding and maintainer capacity.",
     "webpageUrl": {
       "url": "https://serenity-bdd.github.io",
       "wellKnown": ""
@@ -17,7 +17,7 @@
     {
       "guid": "serenity-bdd",
       "name": "Serenity BDD",
-      "description": "Serenity BDD is a test automation library designed to make writing automated acceptance tests easier, and more fun. It supports BDD-style workflows and produces rich reports to help teams understand, maintain, and trust their tests.",
+      "description": "Serenity BDD is a test automation library that makes writing automated acceptance tests easier, and produces rich reports that help teams understand, maintain and trust their tests. It supports BDD workflows with Cucumber and JUnit, the Screenplay pattern, Selenium, Playwright and REST testing, and ships with built-in guidance for AI coding assistants (llms.txt, AGENTS.md and an assistant plugin) so that AI-written tests compile, run and still read as clear business documentation.",
       "webpageUrl": {
         "url": "https://serenity-bdd.github.io",
         "wellKnown": ""
@@ -37,7 +37,9 @@
         "junit",
         "screenplay",
         "reporting",
-        "playwright"
+        "playwright",
+        "selenium",
+        "ai-assisted-testing"
       ]
     }
   ],
@@ -58,11 +60,24 @@
     ],
     "plans": [
       {
+        "guid": "security-maintenance",
+        "status": "active",
+        "name": "Security maintenance",
+        "description": "Maintainer time for prompt triage and fixing of security vulnerabilities, coordinated disclosure, and keeping dependencies up to date. Replaces security maintenance previously funded through Tidelift.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "github-sponsors",
+          "bank-transfer"
+        ]
+      },
+      {
         "guid": "core-maintenance",
         "status": "active",
         "name": "Core maintenance and stability",
-        "description": "Maintainer time for issue triage, bug fixes, dependency/security updates, and PR review to keep Serenity BDD reliable.",
-        "amount": 40000,
+        "description": "Issue triage, bug fixes, release management and pull request review to keep Serenity BDD reliable for the teams that depend on it.",
+        "amount": 25000,
         "currency": "USD",
         "frequency": "yearly",
         "channels": [
@@ -73,8 +88,8 @@
       {
         "guid": "technology-upgrades",
         "status": "active",
-        "name": "Technology upgrades and integration work",
-        "description": "Targeted upgrades to keep pace with modern tooling (e.g., improving Playwright integration aligned with Screenplay patterns) and CI/tooling modernisation.",
+        "name": "Technology upgrades and AI-assisted testing",
+        "description": "Keeping pace with new Java, Selenium and Playwright versions, extending support for AI coding assistants, and improving documentation and examples.",
         "amount": 25000,
         "currency": "USD",
         "frequency": "yearly",
@@ -84,16 +99,15 @@
         ]
       },
       {
-        "guid": "docs-community",
+        "guid": "community-sponsorship",
         "status": "active",
-        "name": "Documentation and contributor support",
-        "description": "Improve docs, examples, and onboarding materials; coordinate low-overhead contributor support (e.g., office hours, sprints).",
-        "amount": 15000,
+        "name": "Community and corporate sponsorship",
+        "description": "One-time or recurring sponsorship of any amount from individuals and companies that use Serenity BDD.",
+        "amount": 0,
         "currency": "USD",
-        "frequency": "yearly",
+        "frequency": "monthly",
         "channels": [
-          "github-sponsors",
-          "bank-transfer"
+          "github-sponsors"
         ]
       }
     ]
