@@ -3,18 +3,19 @@ import clsx from 'clsx';
 import styles from './Sponsors.module.css';
 
 const SponsorList = [
-  {
-    title: 'BrowserStack',
-    logo: 'img/sponsors/browserstack.png',
-    link: 'https://www.browserstack.com/automate?utm_source=serenity&utm_medium=partnered',
-    description: 'Give your users a seamless experience by testing on 3000+ real devices and browsers. Don\'t compromise with emulators and simulators.'
-  },
-  {
-    title: 'LambdaTest',
-    logo: 'img/sponsors/lambda-test.png',
-    link: 'https://www.lambdatest.com?utm_source=serenity_bdd&utm_medium=website',
-    description: 'Perform Automated and Live Interactive Cross Browser Testing on 3000+ Real Browsers and Operating Systems Online.'
-  },
+  // Lapsed sponsorships, kept for reference (re-enable if renewed):
+  // {
+  //   title: 'BrowserStack',
+  //   logo: 'img/sponsors/browserstack.png',
+  //   link: 'https://www.browserstack.com/automate?utm_source=serenity&utm_medium=partnered',
+  //   description: 'Give your users a seamless experience by testing on 3000+ real devices and browsers. Don\'t compromise with emulators and simulators.'
+  // },
+  // {
+  //   title: 'LambdaTest',
+  //   logo: 'img/sponsors/lambda-test.png',
+  //   link: 'https://www.lambdatest.com?utm_source=serenity_bdd&utm_medium=website',
+  //   description: 'Perform Automated and Live Interactive Cross Browser Testing on 3000+ Real Browsers and Operating Systems Online.'
+  // },
   {
     title: 'Serenity Dojo',
     logo: 'img/sponsors/serenity-dojo.png',
