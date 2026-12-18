@@ -4,10 +4,29 @@
         <title>Serenity BDD User Manual Blog</title>
         <link>https://serenity-bdd.github.io/pt-BR/blog</link>
         <description>Serenity BDD User Manual Blog</description>
-        <lastBuildDate>Thu, 02 Feb 2023 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[Tidelift support for Serenity BDD is ending]]></title>
+            <link>https://serenity-bdd.github.io/pt-BR/blog/tidelift-support-for-serenity-bdd-is-ending</link>
+            <guid>https://serenity-bdd.github.io/pt-BR/blog/tidelift-support-for-serenity-bdd-is-ending</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tidelift is ending its support for open source maintainers at the end of 2026, and with it the Tidelift Subscription for Serenity BDD.]]></description>
+            <content:encoded><![CDATA[<p>Tidelift is ending its support for open source maintainers at the end of 2026, and with it the Tidelift Subscription for Serenity BDD.</p>
+<p>Thank you to Tidelift, and to everyone who subscribed through it. Tidelift has been a regular and reliable supporter of Serenity BDD, and has done a lot for the sustainability of open source.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-changes">What changes<a href="https://serenity-bdd.github.io/pt-BR/blog/tidelift-support-for-serenity-bdd-is-ending#what-changes" class="hash-link" aria-label="Link direto para What changes" title="Link direto para What changes" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Security reports.</strong> Please report vulnerabilities through <a href="https://github.com/serenity-bdd/serenity-core/security/advisories/new" target="_blank" rel="noopener noreferrer" class="">GitHub private vulnerability reporting</a> rather than through Tidelift. See the <a href="https://github.com/serenity-bdd/serenity-core/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" class="">security policy</a> for details.</li>
+<li class=""><strong>Tidelift references.</strong> We have removed them from the Serenity BDD README, security policy and funding configuration.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-keep-serenity-bdd-supported">How to keep Serenity BDD supported<a href="https://serenity-bdd.github.io/pt-BR/blog/tidelift-support-for-serenity-bdd-is-ending#how-to-keep-serenity-bdd-supported" class="hash-link" aria-label="Link direto para How to keep Serenity BDD supported" title="Link direto para How to keep Serenity BDD supported" translate="no">​</a></h2>
+<p>If you or your company use Serenity BDD, please consider supporting the project, either through a support contract or by sponsoring it on <a href="https://github.com/sponsors/serenity-bdd/" target="_blank" rel="noopener noreferrer" class="">GitHub Sponsors</a>. The <a class="" href="https://serenity-bdd.github.io/pt-BR/sponsorship">Sponsorship and Support page</a> has the details.</p>
+<p>If you were a Tidelift subscriber and aren't sure what you need, email <a href="mailto:john@serenity-dojo.com" target="_blank" rel="noopener noreferrer" class="">john@serenity-dojo.com</a> and we can work it out.</p>]]></content:encoded>
+            <category>open-source</category>
+            <category>funding</category>
+        </item>
         <item>
             <title><![CDATA[How To Configure Chrome In Serenity BDD]]></title>
             <link>https://serenity-bdd.github.io/pt-BR/blog/2023/02/02/index</link>
