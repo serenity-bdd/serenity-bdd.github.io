@@ -9,6 +9,8 @@ Tidelift is ending its support for open source maintainers at the end of 2026, a
 
 Thank you to Tidelift, and to everyone who subscribed through it. Tidelift has been a regular and reliable supporter of Serenity BDD, and has done a lot for the sustainability of open source.
 
+Unfortunately, the funding from Tidelift amounted to $1,200 each month, a substantial contribution that helped support two developers working on Serenity BDD. While Tidelift was not our only source of funding, we will have to reprioritise.
+
 <!-- truncate -->
 
 ## What changes
