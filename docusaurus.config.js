@@ -86,8 +86,8 @@ const config = {
           },
           {to: 'blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://www.serenitydojo.academy/serenity-bdd-support-packages',
-            label: 'Get Support',
+            to: '/sponsorship',
+            label: 'Support & Sponsorship',
             position: 'right',
           },
         {type: 'dropdown',
@@ -168,6 +168,10 @@ const config = {
               {
                 label: 'Blog',
                 to: '/blog',
+              },
+              {
+                label: 'Sponsorship and Support',
+                to: '/sponsorship',
               },
               {
                 label: 'GitHub',

@@ -1,5 +1,6 @@
 import React from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import styles from './Sponsors.module.css';
 
 const SponsorList = [
@@ -42,6 +43,14 @@ export default function Sponsors() {
           {SponsorList.map((props, idx) => (
             <Sponsor key={idx} {...props} />
           ))}
+        </div>
+        <div className={styles.sponsorsCta}>
+          <p>
+            Serenity BDD is free and open source. Help keep it healthy by sponsoring the project or getting enterprise support.
+          </p>
+          <Link className="button button--primary button--lg" to="/sponsorship">
+            Support &amp; Sponsorship
+          </Link>
         </div>
       </div>
     </section>
