@@ -15,13 +15,13 @@ Uma vantagem importante de usar o Serenity BDD é que você não precisa investi
 - Testes web com Selenium.
 - Testes de API REST com RestAssured.
 - Testes automatizados altamente legíveis, fáceis de manter e escaláveis com o Screenplay Pattern.
-- Especificações executáveis no estilo BDD com Cucumber
+- Especificações executáveis no estilo BDD com Cucumber.
 
-O Serenity não apenas relata quais requisitos foram testados, mas também relata _como_ eles foram testados. Ele inclui detalhes passo a passo de como um teste foi executado, incluindo capturas de tela opcionais, para que seus testes realmente documentem o que sua aplicação faz.
+O Serenity não apenas registra quais requisitos foram testados, mas também registra _como_ eles foram testados. Ele inclui detalhes passo a passo de como um teste foi executado, incluindo capturas de tela opcionais, para que seus testes realmente documentem o que sua aplicação faz.
 
 ![](img/intro-step-details.png)
 
-Mas o Serenity não é apenas sobre relatórios. O objetivo principal do Serenity é facilitar a escrita rápida de critérios de aceitação automatizados bem estruturados e fáceis de manter, usando sua biblioteca de testes BDD ou convencional favorita. Você pode trabalhar com ferramentas de Behavior-Driven-Development como o Cucumber, ou simplesmente usar o JUnit (4 ou 5). Você pode integrar com requisitos armazenados em uma fonte externa (como JIRA ou qualquer outra ferramenta de gerenciamento de casos de teste), ou simplesmente usar uma abordagem baseada em diretórios para organizar seus requisitos.
+Mas o Serenity não se resume a relatórios. O objetivo principal do Serenity é facilitar a escrita rápida de critérios de aceitação automatizados bem estruturados e fáceis de manter, usando sua biblioteca de testes BDD ou convencional favorita. Você pode trabalhar com ferramentas de Behavior-Driven Development como o Cucumber, ou simplesmente usar o JUnit (4 ou 5). Você pode integrar com requisitos armazenados em uma fonte externa (como Jira ou qualquer outra ferramenta de gerenciamento de casos de teste), ou simplesmente usar uma abordagem baseada em diretórios para organizar seus requisitos.
 
 ![](img/intro-scenario.png)
 
@@ -32,4 +32,8 @@ Até novembro de 2014, o Serenity era conhecido pelo nome de Thucydides. Tucídi
 
 De maneira semelhante, o Serenity BDD não apenas relata os resultados dos testes, mas também registra e documenta como cada cenário se desenvolve, proporcionando uma forma particularmente rica de relatórios de teste e documentação viva.
 :::
+:::tip Usando um assistente de codificação com IA
+O Serenity tem várias formas igualmente válidas de escrever testes, e assistentes de codificação com IA frequentemente adivinham um nome de pacote ou misturam duas delas. Consulte [Usando o Serenity BDD com assistentes de codificação com IA](/docs/ai/ai_using_assistants) para páginas com pacotes e expressões idiomáticas verificados, arquivos `AGENTS.md` para cada estilo, uma skill de agente e `llms.txt`.
+:::
+
 ![](img/intro-hoplites.jpeg)

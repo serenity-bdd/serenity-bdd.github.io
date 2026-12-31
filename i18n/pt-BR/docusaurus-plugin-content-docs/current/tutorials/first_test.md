@@ -9,17 +9,17 @@ Neste tutorial, você vai escrever seu primeiro teste com Serenity BDD, usando J
 Para executar este tutorial, você precisará de algumas coisas instaladas em sua máquina:
 * **Java**: O Serenity BDD é uma biblioteca Java, então você precisará de um JDK recente instalado. JDK 17 ou superior deve funcionar bem.
 * **Uma IDE Java**: Você também precisará de um Ambiente de Desenvolvimento Java como IntelliJ ou Eclipse (e conhecimento prático de Java).
-* **Git**: Usaremos um projeto inicial no Github, e o código de exemplo deste projeto também está no Github, então assumo que você tem um entendimento básico de Git.
+* **Git**: Usaremos um projeto inicial no GitHub, e o código de exemplo deste projeto também está no GitHub, então assumo que você tem um entendimento básico de Git.
 
 ## Criando Seu Primeiro Projeto Serenity BDD
 
-Usaremos o projeto template **[Serenity BDD com JUnit](https://github.com/serenity-bdd/serenity-junit-screenplay-starter)** para ter um projeto simples funcionando rapidamente.
+Usaremos o projeto-modelo **[Serenity BDD com JUnit](https://github.com/serenity-bdd/serenity-junit-screenplay-starter)** para ter um projeto simples funcionando rapidamente.
 
 :::note
 Usaremos um estilo de automação de testes bastante convencional neste tutorial, usando Action Class e Page Object. No próximo tutorial, veremos como fazer tudo isso usando o Screenplay Pattern.
 :::
 
-Acesse a [página do template do projeto no Github](https://github.com/serenity-bdd/serenity-junit-pageobjects-starter) e clique em [Use This Template](https://github.com/serenity-bdd/serenity-junit-pageobjects-starter/generate).
+Acesse a [página do modelo do projeto no GitHub](https://github.com/serenity-bdd/serenity-junit-pageobjects-starter) e clique em [Use This Template](https://github.com/serenity-bdd/serenity-junit-pageobjects-starter/generate).
 
 ![](img/junit-template.png)
 
@@ -85,11 +85,11 @@ class WhenSearchingByKeyword {
 
 Este driver será usado em todo o teste, incluindo em qualquer Page Object ou Action Class (mais sobre isso adiante) que forem criados como parte do teste.
 
-### Criando Action Classes
+### Criando Action Class
 
 Poderíamos simplesmente começar a usar esta variável `driver` para interagir com o navegador. Isso funcionaria bem. Mas manter o código de teste bem organizado e estruturado é essencial para manter os custos de manutenção baixos. E o Serenity BDD nos dá várias maneiras de fazer isso.
 
-Uma das maneiras mais simples de fazer isso é chamada de _Action Class_. As Action Class são classes pequenas e reutilizáveis com métodos que encapsulam ações-chave do usuário.
+Uma das maneiras mais simples de fazer isso é chamada de _Action Class_. Objetos de Action Class são classes pequenas e reutilizáveis com métodos que encapsulam ações-chave do usuário.
 
 Por exemplo, poderíamos dividir este teste em três passos:
   - Navegar para a página inicial do DuckDuckGo
@@ -108,7 +108,7 @@ public class NavigateActions extends UIInteractions {
 }
 ```
 
-Uma classe UI Interactions é uma classe contendo métodos que podem interagir com uma página web. Quando estendemos a classe `UIInteractions`, o Serenity automaticamente injetará a instância do WebDriver `@Managed` que vimos anteriormente sempre que usarmos uma instância desta classe em nossos testes.
+Uma classe de UI Interactions contém métodos que podem interagir com uma página web. Quando estendemos a classe `UIInteractions`, o Serenity automaticamente injetará a instância do WebDriver `@Managed` que vimos anteriormente sempre que usarmos uma instância desta classe em nossos testes.
 
 A classe `UIInteractions` dá acesso a uma série de métodos que você pode usar para interagir com a página. Por exemplo, como podemos ver neste exemplo, o método `openUrl()` é usado para abrir uma página em uma URL especificada.
 
@@ -139,7 +139,7 @@ O terceiro passo do nosso teste é ler o título da barra lateral dos resultados
 
 ![](img/result-module-title.png)
 
-Podemos fazer isso com um objeto Page Component. Os Page Component (que estendem a classe `PageComponent`) são similares às Action Class, mas focam em ler informações de uma parte específica de uma página web, ao invés de modelar interações do usuário.
+Podemos fazer isso com um objeto Page Component. Objetos de Page Component (que estendem a classe `PageComponent`) são similares a objetos de Action Class, mas focam em ler informações de uma parte específica de uma página web, em vez de modelar interações do usuário.
 
 Para ler o título da barra lateral nesta tela, crie uma nova classe chamada `SearchResultSidebar` com o seguinte código:
 
@@ -155,7 +155,7 @@ public class SearchResultSidebar extends PageComponent {
 
 Mais uma vez estamos localizando o elemento usando o operador `$` e um seletor CSS, e retornando o valor de texto do elemento encontrado.
 
-### Usando Action Classes e Page Components no Teste
+### Usando Action Class e Page Component no teste
 
 Agora que criamos Action Class para os dois primeiros passos, vamos adicioná-las ao nosso teste. O Serenity reconhece Action Class e objetos Page Component e os instancia automaticamente com a instância do WebDriver @Managed, então simplesmente precisamos declará-los como campos da classe, e então usá-los em nosso teste.
 
@@ -186,13 +186,13 @@ class WhenSearchingByKeyword {
 }
 ```
 
-### Reportando os passos
+### Registrando os passos
 
 Agora temos um teste funcionando. Você pode executá-lo de dentro da sua IDE, ou executando `mvn verify` na linha de comando.
 
 No entanto, há mais um passo que podemos fazer. O Serenity BDD é uma ferramenta de documentação viva, o que significa que ele visa documentar não apenas quais testes são executados, mas como eles são executados.
 
-Podemos controlar como o Serenity reporta cada método em uma classe `UIInteractions` usando a anotação `@Step`. Quando você coloca uma anotação `@Step` em um método `UIInteractions`, este método aparecerá nos relatórios do Serenity sempre que for chamado.
+Podemos controlar como o Serenity registra cada método em uma classe `UIInteractions` usando a anotação `@Step`. Quando você coloca uma anotação `@Step` em um método `UIInteractions`, este método aparecerá nos relatórios do Serenity sempre que for chamado.
 
 Vamos ver como funciona. Atualize as classes `NavigateActions` e `SearchActions` para incluir as anotações `@Step` assim:
 
@@ -222,9 +222,9 @@ public class SearchActions extends UIInteractions {
 }
 ```
 
-### Reportando asserções
+### Registrando asserções
 
-O último passo do nosso teste é uma asserção. Podemos reportar a asserção envolvendo-a no método `Serenity.reportThat()`, usando uma expressão Lambda para a asserção real:
+O último passo do nosso teste é uma asserção. Podemos registrar a asserção envolvendo-a no método `Serenity.reportThat()`, usando uma expressão Lambda para a asserção real:
 
 ```java
 @Test
@@ -241,7 +241,7 @@ void theKeywordShouldAppearInTheResultsSidebar() {
 
 ## Gerando os relatórios
 
-Vamos executar os testes e ver como ficam os relatórios. Delete o pacote `wikipedia` (não precisamos mais dos testes de exemplo) e execute `mvn verify` na linha de comando. Você deverá ver uma saída parecida com esta:
+Vamos executar os testes e ver como ficam os relatórios. Exclua o pacote `wikipedia` (não precisamos mais dos testes de exemplo) e execute `mvn verify` na linha de comando. Você deverá ver uma saída parecida com esta:
 
 ```bash
 $ mvn verify
@@ -282,6 +282,6 @@ Clique na aba "Test Results" e abra o cenário "When Searching By Keyword". Isso
 
 ![](img/report-keyword-search.png)
 
-## Conclusao
+## Conclusão
 
-Parabens! Voce escreveu seu primeiro teste Serenity BDD e viu um pouco do que o Serenity BDD pode fazer!
+Parabéns! Você escreveu seu primeiro teste Serenity BDD e viu um pouco do que o Serenity BDD pode fazer!
